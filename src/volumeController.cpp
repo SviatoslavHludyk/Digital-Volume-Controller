@@ -7,6 +7,7 @@ const int ledDecrease = 2; // LED to indicate volume decrease
 const int ledIncrease = 3; // LED to indicate volume increase
 const int irReceiverPin = 10; // Pin for the IR receiver
 
+
 // DS1804 digital potentiometer pin assignments
 const int inc = 7; // Increment pin for the digital potentiometer
 const int ud = 8;  // Up/Down pin to control direction (volume increase/decrease)
